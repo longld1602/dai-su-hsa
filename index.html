@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đại Sứ Truyền Thông HSA Education 2K9 — Kiếm đến 500K/giới thiệu</title>
+<meta name="description" content="Học sinh 2K8 đã học HSA Education? Chia sẻ trải nghiệm của bạn với 2K9 và kiếm đến 500.000đ mỗi học sinh đăng ký thành công. Hoàn toàn miễn phí.">
+<meta property="og:title" content="Đại Sứ Truyền Thông HSA Education — Kiếm đến 500K/giới thiệu">
+<meta property="og:description" content="Trở thành Đại Sứ HSA, chia sẻ hành trình 2K8, nhận hoa hồng thật. Đăng ký miễn phí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue: #0A3D91;
+  --blue-mid: #1E5FB8;
+  --blue-light: #2B74D4;
+  --gold: #FFB627;
+  --gold-dark: #FF8A00;
+  --white: #FFFFFF;
+  --gray-light: #F5F7FA;
+  --gray-mid: #E8ECF4;
+  --text-dark: #0D1B3E;
+  --text-mid: #3D5280;
+  --text-light: #6B82AB;
+  --hero-gradient: linear-gradient(135deg, #0A3D91 0%, #1E5FB8 100%);
+  --cta-gradient: linear-gradient(90deg, #FFB627, #FF8A00);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',sans-serif;color:var(--text-dark);overflow-x:hidden;background:#fff}
+
+/* ===== PROGRESS BAR ===== */
+#progress-bar{position:fixed;top:0;left:0;height:3px;background:var(--cta-gradient);z-index:9999;transition:width .1s;width:0%}
+
+/* ===== FLOATING CTA (mobile) ===== */
+.float-cta{
+  display:none;position:fixed;bottom:24px;right:20px;z-index:1000;
+  width:60px;height:60px;border-radius:50%;
+  background:var(--cta-gradient);border:none;cursor:pointer;
+  font-size:24px;box-shadow:0 4px 20px rgba(255,138,0,.5);
+  animation:bounce-float 5s ease-in-out infinite;
+  align-items:center;justify-content:center;
+}
+@media(max-width:768px){.float-cta{display:flex}}
+@keyframes bounce-float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+
+/* ===== STICKY HEADER ===== */
+.sticky-header{
+  position:fixed;top:3px;left:0;right:0;z-index:100;
+  background:rgba(10,61,145,.95);backdrop-filter:blur(10px);
+  padding:12px 24px;display:flex;align-items:center;justify-content:space-between;
+  transform:translateY(-80px);transition:transform .3s ease;
+}
+.sticky-header.visible{transform:translateY(0)}
+.sticky-logo{font-family:'Sora',sans-serif;font-weight:800;color:#fff;font-size:18px}
+.sticky-logo span{color:var(--gold)}
+.sticky-btn{
+  background:var(--cta-gradient);color:#fff;border:none;cursor:pointer;
+  padding:8px 20px;border-radius:8px;font-weight:700;font-size:14px;
+  font-family:'Be Vietnam Pro',sans-serif;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background:var(--hero-gradient);
+  min-height:100vh;padding:100px 24px 80px;
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-bg-circle{
+  position:absolute;border-radius:50%;
+  background:radial-gradient(circle, rgba(255,182,39,.25) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-bg-circle.c1{width:500px;height:500px;top:-100px;right:-100px}
+.hero-bg-circle.c2{width:300px;height:300px;bottom:-50px;left:-80px}
+.hero-bg-circle.c3{width:200px;height:200px;top:40%;left:40%;opacity:.3}
+
+/* Floating elements */
+.floater{
+  position:absolute;pointer-events:none;font-size:28px;
+  animation:float-drift 6s ease-in-out infinite;opacity:.7;
+}
+.floater:nth-child(1){top:15%;left:8%;animation-delay:0s}
+.floater:nth-child(2){top:25%;right:12%;animation-delay:1.2s;font-size:22px}
+.floater:nth-child(3){bottom:20%;left:15%;animation-delay:2.5s;font-size:20px}
+.floater:nth-child(4){top:60%;right:8%;animation-delay:0.7s}
+.floater:nth-child(5){bottom:35%;right:20%;animation-delay:3.1s;font-size:18px}
+.floater:nth-child(6){top:40%;left:5%;animation-delay:1.8s;font-size:16px}
+@keyframes float-drift{
+  0%,100%{transform:translateY(0) rotate(0deg)}
+  33%{transform:translateY(-14px) rotate(5deg)}
+  66%{transform:translateY(8px) rotate(-3deg)}
+}
+
+.hero-inner{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;gap:48px;text-align:center}}
+
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid rgba(255,182,39,.6);
+  background:rgba(255,255,255,.12);backdrop-filter:blur(8px);
+  padding:8px 16px;border-radius:100px;
+  color:#fff;font-size:13px;font-weight:600;letter-spacing:.3px;
+  margin-bottom:24px;animation:slide-up .6s ease both;
+}
+
+.hero-headline{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(28px,4vw,50px);color:#fff;
+  line-height:1.15;margin-bottom:20px;
+  animation:slide-up .6s .15s ease both;
+}
+.hero-headline em{color:var(--gold);font-style:normal;display:block}
+
+.hero-sub{
+  color:rgba(255,255,255,.85);font-size:clamp(15px,2vw,18px);
+  line-height:1.7;margin-bottom:36px;
+  animation:slide-up .6s .3s ease both;
+  min-height:60px;
+}
+
+.hero-ctas{
+  display:flex;flex-wrap:wrap;gap:16px;margin-bottom:28px;
+  animation:slide-up .6s .45s ease both;
+}
+@media(max-width:900px){.hero-ctas{justify-content:center}}
+
+.btn-primary{
+  background:var(--cta-gradient);color:#fff;
+  padding:18px 36px;border-radius:12px;border:none;cursor:pointer;
+  font-family:'Be Vietnam Pro',sans-serif;font-weight:800;font-size:16px;
+  box-shadow:0 4px 24px rgba(255,138,0,.45);
+  position:relative;overflow:hidden;
+  animation:pulse-cta 2.5s ease-in-out infinite;
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-primary::after{
+  content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);
+  animation:shimmer 2.5s ease-in-out infinite;
+}
+@keyframes shimmer{0%{left:-100%}50%,100%{left:100%}}
+@keyframes pulse-cta{
+  0%,100%{box-shadow:0 4px 24px rgba(255,138,0,.45)}
+  50%{box-shadow:0 4px 36px rgba(255,138,0,.7),0 0 60px rgba(255,138,0,.2)}
+}
+.btn-primary:hover{transform:scale(1.04);box-shadow:0 8px 36px rgba(255,138,0,.6)}
+
+.btn-secondary{
+  background:transparent;color:#fff;
+  padding:16px 28px;border-radius:12px;
+  border:1.5px solid rgba(255,255,255,.5);cursor:pointer;
+  font-family:'Be Vietnam Pro',sans-serif;font-weight:600;font-size:15px;
+  transition:all .2s;
+}
+.btn-secondary:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+.hero-proof{
+  color:rgba(255,255,255,.75);font-size:13px;
+  animation:slide-up .6s .6s ease both;
+}
+.hero-proof span{color:var(--gold)}
+
+/* Right visual */
+.hero-visual{
+  position:relative;display:flex;justify-content:center;
+  animation:slide-up .6s .2s ease both;
+}
+.visual-main{
+  background:rgba(255,255,255,.12);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.2);border-radius:24px;
+  padding:32px;max-width:400px;width:100%;position:relative;
+}
+.visual-phone{
+  background:rgba(255,255,255,.08);border-radius:16px;
+  padding:20px;margin-bottom:16px;border:1px solid rgba(255,255,255,.15);
+}
+.visual-bar{height:8px;border-radius:4px;margin-bottom:10px}
+.vb1{background:rgba(255,255,255,.6);width:80%}
+.vb2{background:rgba(255,255,255,.3);width:60%}
+.vb3{background:rgba(255,182,39,.6);width:70%}
+.visual-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vstat{
+  background:rgba(255,255,255,.1);border-radius:12px;padding:14px;text-align:center;
+  border:1px solid rgba(255,255,255,.12);
+}
+.vstat-num{font-family:'Sora',sans-serif;font-weight:800;font-size:22px;color:var(--gold)}
+.vstat-label{color:rgba(255,255,255,.7);font-size:11px;margin-top:4px}
+.pop-badge{
+  position:absolute;background:var(--cta-gradient);
+  color:#fff;font-weight:800;font-size:14px;padding:10px 16px;border-radius:12px;
+  box-shadow:0 4px 20px rgba(255,138,0,.5);
+  animation:pop-in 1s 1s ease both,badge-float 3s 2s ease-in-out infinite;
+}
+.pb-top{top:-16px;right:-16px}
+.pb-bot{bottom:-16px;left:-16px;font-size:12px}
+@keyframes pop-in{0%{opacity:0;transform:scale(0)}100%{opacity:1;transform:scale(1)}}
+@keyframes badge-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ===== KEYFRAMES COMMON ===== */
+@keyframes slide-up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+
+/* ===== REVEAL ON SCROLL ===== */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+
+/* ===== SECTION SHARED ===== */
+.section{padding:80px 24px}
+.section-inner{max-width:1100px;margin:0 auto}
+.section-title{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(24px,3.5vw,40px);margin-bottom:12px;color:var(--text-dark)
+}
+.section-sub{color:var(--text-mid);font-size:clamp(14px,1.8vw,17px);line-height:1.7;margin-bottom:48px}
+.text-center{text-align:center}
+
+/* ===== MARQUEE ===== */
+.marquee-wrap{background:var(--blue);padding:14px 0;overflow:hidden}
+.marquee{display:flex;gap:0;white-space:nowrap;animation:marquee-scroll 25s linear infinite}
+.marquee-item{
+  color:rgba(255,255,255,.85);font-size:14px;font-weight:600;
+  padding:0 32px;border-right:1px solid rgba(255,255,255,.2);
+  flex-shrink:0;
+}
+.marquee-item span{color:var(--gold)}
+@keyframes marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ===== SECTION 2: WHY YOU ===== */
+.why-section{background:var(--white)}
+.cards-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:900px){.cards-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.cards-grid{grid-template-columns:1fr}}
+.why-card{
+  background:var(--gray-light);border-radius:20px;padding:32px 24px;
+  border:1px solid var(--gray-mid);transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.why-card:hover{transform:translateY(-8px);box-shadow:0 16px 48px rgba(10,61,145,.12);border-color:rgba(10,61,145,.2)}
+.card-icon{font-size:40px;margin-bottom:16px}
+.card-title{font-family:'Sora',sans-serif;font-weight:700;font-size:18px;margin-bottom:10px;color:var(--text-dark)}
+.card-body{color:var(--text-mid);font-size:14px;line-height:1.7}
+.bridge-text{
+  text-align:center;margin-top:40px;
+  font-style:italic;color:var(--text-mid);font-size:16px;
+  background:linear-gradient(90deg,#0A3D91,#1E5FB8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  font-weight:600;
+}
+
+/* ===== SECTION 3: HOW IT WORKS ===== */
+.how-section{background:var(--gray-light)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+@media(max-width:900px){.steps-grid{grid-template-columns:1fr;gap:0}}
+.step-connector{
+  display:none;
+  position:absolute;top:60px;left:12%;right:12%;height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-dark));
+  z-index:0;border-radius:2px;
+  transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease;
+}
+.step-connector.visible{transform:scaleX(1)}
+@media(min-width:900px){.step-connector{display:block}}
+.step-item{
+  text-align:center;padding:32px 20px;position:relative;z-index:1;
+  background:transparent;
+}
+.step-num{
+  width:56px;height:56px;background:var(--cta-gradient);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;margin:0 auto 20px;
+  font-family:'Sora',sans-serif;font-weight:800;font-size:20px;color:#fff;
+  box-shadow:0 4px 16px rgba(255,138,0,.4);
+}
+.step-icon{font-size:28px;margin-bottom:12px}
+.step-title{font-family:'Sora',sans-serif;font-weight:700;font-size:17px;margin-bottom:8px;color:var(--text-dark)}
+.step-desc{color:var(--text-mid);font-size:13px;line-height:1.7}
+
+/* ===== SECTION 4: BENEFITS ===== */
+.benefits-section{background:#fff;overflow:hidden}
+.benefits-grid{display:flex;flex-direction:column;gap:64px}
+.benefit-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
+}
+.benefit-row.reverse{direction:rtl}
+.benefit-row.reverse>*{direction:ltr}
+@media(max-width:768px){
+  .benefit-row,.benefit-row.reverse{grid-template-columns:1fr;direction:ltr}
+}
+.benefit-text-col{}
+.benefit-tag{
+  display:inline-block;background:rgba(10,61,145,.08);color:var(--blue);
+  padding:6px 14px;border-radius:100px;font-size:12px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.5px;margin-bottom:16px;
+}
+.benefit-title{
+  font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(20px,2.8vw,30px);
+  color:var(--text-dark);line-height:1.3;margin-bottom:14px;
+}
+.benefit-title span{color:var(--gold-dark)}
+.benefit-desc{color:var(--text-mid);font-size:15px;line-height:1.8;margin-bottom:20px}
+.benefit-note{
+  background:var(--gray-light);border-left:4px solid var(--gold);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:13px;color:var(--text-mid);font-style:italic;
+}
+.benefit-visual{
+  background:var(--hero-gradient);border-radius:24px;padding:36px;
+  display:flex;flex-direction:column;gap:16px;min-height:220px;justify-content:center;
+  position:relative;overflow:hidden;
+}
+.benefit-visual::before{
+  content:'';position:absolute;top:-40px;right:-40px;
+  width:160px;height:160px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,182,39,.3) 0%,transparent 70%);
+}
+.bv-item{
+  display:flex;align-items:center;gap:16px;
+  background:rgba(255,255,255,.1);border-radius:12px;padding:16px;
+  border:1px solid rgba(255,255,255,.15);
+}
+.bv-icon{font-size:28px;flex-shrink:0}
+.bv-text{color:#fff;font-size:14px;font-weight:500;line-height:1.5}
+.bv-text strong{color:var(--gold);display:block;font-size:18px;font-weight:800}
+
+/* SECTION 4 MID CTA */
+.mid-cta-wrap{text-align:center;padding:40px 0 0}
+
+/* ===== SECTION 5: TESTIMONIALS ===== */
+.testimonials-section{background:var(--gray-light)}
+.testimonials-slider{position:relative;overflow:hidden}
+.slider-track{display:flex;transition:transform .5s ease}
+.testimonial-card{
+  flex-shrink:0;width:calc(33.33% - 16px);margin-right:24px;
+  background:#fff;border-radius:20px;padding:28px;
+  box-shadow:0 4px 24px rgba(10,61,145,.08);
+  border:1px solid var(--gray-mid);
+}
+@media(max-width:768px){.testimonial-card{width:calc(100% - 0px);margin-right:24px}}
+@media(max-width:900px) and (min-width:769px){.testimonial-card{width:calc(50% - 12px)}}
+.tcard-avatar{
+  width:56px;height:56px;border-radius:50%;background:var(--hero-gradient);
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;flex-shrink:0;
+}
+.tcard-header{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.tcard-info{}
+.tcard-name{font-weight:700;font-size:15px;color:var(--text-dark)}
+.tcard-school{font-size:12px;color:var(--text-light);margin-top:2px}
+.tcard-score{
+  display:inline-block;background:rgba(255,182,39,.15);color:var(--gold-dark);
+  font-weight:700;font-size:11px;padding:3px 10px;border-radius:100px;margin-top:4px;
+}
+.tcard-quote{color:var(--text-mid);font-size:14px;line-height:1.75;font-style:italic;margin-bottom:20px}
+.tcard-stats{display:flex;gap:16px;padding-top:16px;border-top:1px solid var(--gray-mid)}
+.tstat{flex:1;text-align:center}
+.tstat-num{font-family:'Sora',sans-serif;font-weight:800;font-size:18px;color:var(--blue)}
+.tstat-label{font-size:11px;color:var(--text-light);margin-top:2px}
+.slider-dots{display:flex;justify-content:center;gap:8px;margin-top:28px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--gray-mid);cursor:pointer;border:none;transition:all .3s}
+.dot.active{background:var(--blue);width:28px;border-radius:5px}
+
+/* COUNTERS */
+.counters-section{background:var(--hero-gradient);padding:64px 24px}
+.counters-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+@media(max-width:600px){.counters-grid{grid-template-columns:repeat(2,1fr)}}
+.counter-item{text-align:center}
+.counter-num{
+  font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(32px,5vw,52px);
+  color:var(--gold);display:block;
+}
+.counter-label{color:rgba(255,255,255,.8);font-size:14px;margin-top:8px;line-height:1.4}
+
+/* ===== SECTION 6: SUPPORT ===== */
+.support-section{background:rgba(10,61,145,.04)}
+.support-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+@media(max-width:768px){.support-grid{grid-template-columns:1fr}}
+.support-card{
+  background:#fff;border-radius:20px;padding:32px;text-align:center;
+  border:1px solid var(--gray-mid);transition:all .3s;
+}
+.support-card:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(10,61,145,.1)}
+.support-anim{font-size:48px;margin-bottom:20px;display:block;animation:sway 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.support-title{font-family:'Sora',sans-serif;font-weight:700;font-size:18px;margin-bottom:10px;color:var(--text-dark)}
+.support-desc{color:var(--text-mid);font-size:14px;line-height:1.7}
+
+/* ===== FORM SECTION ===== */
+.form-section{background:var(--hero-gradient);padding:80px 24px;position:relative;overflow:hidden}
+.form-section::before{
+  content:'';position:absolute;top:-100px;left:-100px;
+  width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,182,39,.2) 0%,transparent 70%);
+}
+.form-section::after{
+  content:'';position:absolute;bottom:-80px;right:-80px;
+  width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,182,39,.15) 0%,transparent 70%);
+}
+.form-card{
+  max-width:620px;margin:0 auto;
+  background:#fff;border-radius:24px;padding:48px 40px;
+  box-shadow:0 32px 80px rgba(0,0,0,.25);position:relative;z-index:1;
+}
+@media(max-width:500px){.form-card{padding:32px 20px}}
+.form-badge{
+  text-align:center;font-size:32px;margin-bottom:20px;
+  animation:pulse-cta 2.5s ease-in-out infinite;display:block;
+}
+.form-title{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(20px,3vw,28px);color:var(--text-dark);text-align:center;margin-bottom:8px;
+}
+.form-sub{color:var(--text-mid);font-size:14px;text-align:center;line-height:1.6;margin-bottom:32px}
+
+.field-group{margin-bottom:20px}
+.field-label{
+  display:block;font-weight:600;font-size:14px;margin-bottom:6px;
+  color:var(--text-dark);
+}
+.field-wrap{position:relative}
+.field-icon{
+  position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  font-size:18px;pointer-events:none;
+}
+.field-wrap input,.field-wrap select{
+  width:100%;padding:14px 14px 14px 44px;
+  border:2px solid var(--gray-mid);border-radius:12px;
+  font-family:'Be Vietnam Pro',sans-serif;font-size:15px;color:var(--text-dark);
+  background:#fff;outline:none;transition:border-color .25s,box-shadow .25s;
+  appearance:none;
+}
+.field-wrap input:focus,.field-wrap select:focus{
+  border-color:var(--blue-mid);box-shadow:0 0 0 4px rgba(30,95,184,.12);
+}
+.field-helper{font-size:12px;color:var(--text-light);margin-top:5px}
+.field-error{font-size:12px;color:#E02020;margin-top:5px;display:none}
+
+.checkbox-wrap{display:flex;gap:12px;align-items:flex-start}
+.checkbox-wrap input[type=checkbox]{
+  width:18px;height:18px;margin-top:2px;flex-shrink:0;
+  accent-color:var(--blue);cursor:pointer;
+}
+.checkbox-label{font-size:13px;color:var(--text-mid);line-height:1.6}
+.checkbox-label a{color:var(--blue);text-decoration:underline}
+
+.btn-submit{
+  width:100%;padding:18px;background:var(--cta-gradient);color:#fff;border:none;
+  border-radius:14px;font-family:'Sora',sans-serif;font-weight:800;font-size:16px;
+  cursor:pointer;margin-top:24px;
+  box-shadow:0 4px 24px rgba(255,138,0,.45);
+  transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden;
+}
+.btn-submit::after{
+  content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);
+  animation:shimmer 2s ease-in-out infinite;
+}
+.btn-submit:hover{transform:scale(1.02);box-shadow:0 8px 36px rgba(255,138,0,.6)}
+.form-secure{text-align:center;color:var(--text-light);font-size:12px;margin-top:12px}
+
+/* THANK YOU STATE */
+.thank-you{
+  display:none;text-align:center;padding:20px;
+}
+.thank-you.show{display:block}
+.ty-emoji{font-size:64px;display:block;margin-bottom:20px;animation:bounce-in .5s ease}
+@keyframes bounce-in{0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.ty-title{font-family:'Sora',sans-serif;font-weight:800;font-size:26px;color:var(--text-dark);margin-bottom:12px}
+.ty-sub{color:var(--text-mid);font-size:15px;line-height:1.7}
+
+/* ===== CONFETTI ===== */
+.confetti-piece{
+  position:fixed;width:10px;height:10px;border-radius:2px;
+  animation:confetti-fall 3s ease-in forwards;z-index:9999;pointer-events:none;
+}
+@keyframes confetti-fall{
+  0%{transform:translateY(-20px) rotate(0deg);opacity:1}
+  100%{transform:translateY(110vh) rotate(720deg);opacity:0}
+}
+
+/* ===== FAQ ===== */
+.faq-section{background:#fff}
+.faq-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--gray-mid);border-radius:20px;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--gray-mid)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;
+  padding:20px 24px;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  font-family:'Be Vietnam Pro',sans-serif;font-weight:700;font-size:15px;color:var(--text-dark);
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--gray-light)}
+.faq-q.open{background:rgba(10,61,145,.04);color:var(--blue)}
+.faq-chevron{font-size:14px;transition:transform .3s;flex-shrink:0}
+.faq-q.open .faq-chevron{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;
+  padding:0 24px;color:var(--text-mid);font-size:14px;line-height:1.8;
+}
+.faq-a.open{max-height:300px;padding:0 24px 20px}
+
+/* ===== FINAL CTA ===== */
+.final-cta{
+  background:linear-gradient(135deg,#072d6b 0%,#1a4fa8 50%,#0f2d7a 100%);
+  padding:100px 24px;text-align:center;position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 30% 50%,rgba(255,182,39,.12) 0%,transparent 60%),
+            radial-gradient(ellipse at 70% 50%,rgba(255,138,0,.08) 0%,transparent 60%);
+}
+.final-title{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(26px,4vw,46px);color:#fff;
+  line-height:1.2;margin-bottom:20px;position:relative;z-index:1;
+}
+.final-title em{color:var(--gold);font-style:normal}
+.final-sub{color:rgba(255,255,255,.8);font-size:16px;line-height:1.7;max-width:600px;margin:0 auto 40px;position:relative;z-index:1}
+.final-bullets{
+  display:flex;flex-direction:column;gap:12px;align-items:center;margin-bottom:44px;position:relative;z-index:1;
+}
+.final-bullet{color:#fff;font-size:15px;font-weight:500;display:flex;align-items:center;gap:10px}
+.final-bullet::before{content:'✅';font-size:16px}
+.final-cta-inner{position:relative;z-index:1}
+.btn-final{
+  display:inline-block;background:var(--cta-gradient);color:#fff;
+  padding:22px 56px;border-radius:16px;border:none;cursor:pointer;
+  font-family:'Sora',sans-serif;font-weight:800;font-size:18px;
+  box-shadow:0 8px 40px rgba(255,138,0,.5);
+  animation:pulse-cta 2.5s ease-in-out infinite;
+  transition:transform .2s;
+}
+.btn-final:hover{transform:scale(1.05)}
+.final-assurance{color:rgba(255,255,255,.6);font-size:13px;margin-top:16px;position:relative;z-index:1}
+
+/* Stars decoration */
+.star-float{position:absolute;color:var(--gold);opacity:.4;pointer-events:none;animation:star-orbit 8s linear infinite}
+.star-float:nth-child(1){top:10%;left:5%;font-size:20px;animation-duration:7s}
+.star-float:nth-child(2){top:20%;right:8%;font-size:14px;animation-duration:9s;animation-delay:2s}
+.star-float:nth-child(3){bottom:15%;left:10%;font-size:16px;animation-delay:4s}
+.star-float:nth-child(4){bottom:20%;right:5%;font-size:22px;animation-delay:1s}
+@keyframes star-orbit{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-20px) scale(1.2)}}
+
+/* ===== FOOTER ===== */
+.footer{background:#06215A;padding:60px 24px 30px}
+.footer-inner{max-width:1100px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-bottom:40px}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:32px}}
+.footer-logo{font-family:'Sora',sans-serif;font-weight:800;font-size:24px;color:#fff;margin-bottom:12px}
+.footer-logo span{color:var(--gold)}
+.footer-tagline{color:rgba(255,255,255,.6);font-size:14px;line-height:1.6;margin-bottom:16px}
+.footer-address{color:rgba(255,255,255,.45);font-size:12px;line-height:1.6}
+.footer-col-title{font-weight:700;color:#fff;font-size:15px;margin-bottom:16px}
+.footer-link{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.65);font-size:14px;margin-bottom:10px;text-decoration:none;transition:color .2s}
+.footer-link:hover{color:var(--gold)}
+.social-row{display:flex;gap:12px;margin-top:8px}
+.social-icon{
+  width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;font-size:18px;
+  transition:background .2s,transform .2s;cursor:pointer;text-decoration:none;
+}
+.social-icon:hover{background:var(--gold-dark);transform:scale(1.1)}
+.footer-bottom{
+  padding-top:28px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+}
+.footer-copy{color:rgba(255,255,255,.4);font-size:12px}
+.footer-links-row{display:flex;gap:20px}
+.footer-links-row a{color:rgba(255,255,255,.4);font-size:12px;text-decoration:underline;cursor:pointer}
+
+/* ===== EXIT POPUP ===== */
+.exit-popup{
+  display:none;position:fixed;inset:0;z-index:9000;
+  background:rgba(0,0,0,.6);backdrop-filter:blur(4px);
+  align-items:center;justify-content:center;padding:24px;
+}
+.exit-popup.show{display:flex}
+.exit-card{
+  background:#fff;border-radius:24px;padding:48px 40px;max-width:440px;width:100%;
+  text-align:center;position:relative;
+}
+.exit-close{
+  position:absolute;top:16px;right:20px;background:none;border:none;
+  font-size:20px;cursor:pointer;color:var(--text-light);
+}
+.exit-emoji{font-size:56px;display:block;margin-bottom:16px}
+.exit-title{font-family:'Sora',sans-serif;font-weight:800;font-size:24px;color:var(--text-dark);margin-bottom:10px}
+.exit-body{color:var(--text-mid);font-size:14px;line-height:1.7;margin-bottom:28px}
+.exit-cta{
+  width:100%;padding:16px;background:var(--cta-gradient);color:#fff;border:none;
+  border-radius:12px;font-family:'Sora',sans-serif;font-weight:800;font-size:15px;
+  cursor:pointer;margin-bottom:10px;
+}
+.exit-no{color:var(--text-light);font-size:13px;cursor:pointer;text-decoration:underline;background:none;border:none}
+</style>
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- Sticky Header -->
+<header class="sticky-header" id="sticky-header">
+  <div class="sticky-logo">HSA <span>Education</span></div>
+  <button class="sticky-btn" onclick="scrollToForm()">🚀 Đăng ký ngay</button>
+</header>
+
+<!-- Float CTA Mobile -->
+<button class="float-cta" onclick="scrollToForm()" aria-label="Đăng ký làm Đại Sứ">🚀</button>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-bg-circle c3"></div>
+  <span class="floater">🥇</span>
+  <span class="floater">⭐</span>
+  <span class="floater">💰</span>
+  <span class="floater">🏆</span>
+  <span class="floater">✨</span>
+  <span class="floater">🎯</span>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">🏆 DÀNH RIÊNG CHO HỌC SINH HSA 2K8 THI HSA 2026</div>
+      <h1 class="hero-headline">
+        Bạn đã làm nên điều tuyệt vời với HSA 2026.
+        <em>Giờ là lúc truyền cảm hứng — và kiếm đến 500K mỗi giới thiệu.</em>
+      </h1>
+      <p class="hero-sub" id="typing-sub"></p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="scrollToForm()">🚀 Đăng ký làm Đại Sứ ngay</button>
+        <button class="btn-secondary" onclick="document.getElementById('benefits').scrollIntoView({behavior:'smooth'})">Xem quyền lợi chi tiết ↓</button>
+      </div>
+      <p class="hero-proof"><span>⭐</span> Hoa hồng lên đến 500.000đ/học sinh • Đối soát cuối tháng • Nhận sau 3-5 ngày</p>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-main">
+        <div class="pop-badge pb-top">💰 +500.000đ</div>
+        <div class="visual-phone">
+          <div class="visual-bar vb1"></div>
+          <div class="visual-bar vb2"></div>
+          <div class="visual-bar vb3"></div>
+        </div>
+        <div class="visual-stats">
+          <div class="vstat">
+            <div class="vstat-num" id="v-stat1">0</div>
+            <div class="vstat-label">Đại sứ đang hoạt động</div>
+          </div>
+          <div class="vstat">
+            <div class="vstat-num" id="v-stat2">0tr</div>
+            <div class="vstat-label">Hoa hồng đã chi trả</div>
+          </div>
+          <div class="vstat">
+            <div class="vstat-num" id="v-stat3">0</div>
+            <div class="vstat-label">Học sinh 2K9 đã đăng ký</div>
+          </div>
+          <div class="vstat">
+            <div class="vstat-num">3-5</div>
+            <div class="vstat-label">Ngày nhận hoa hồng</div>
+          </div>
+        </div>
+        <div class="pop-badge pb-bot">🎓 Miễn phí • Không giới hạn</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-wrap">
+  <div class="marquee" id="marquee">
+    <span class="marquee-item">🥇 Nguyễn Minh Anh — <span>125/150</span> HSA 2026 — 7 học sinh đăng ký</span>
+    <span class="marquee-item">🏆 Trần Quốc Bảo — <span>118/150</span> — 4 học sinh đăng ký — <span>2.000.000đ</span></span>
+    <span class="marquee-item">⭐ Lê Thu Hà — <span>130/150</span> — 11 học sinh — <span>5.500.000đ</span></span>
+    <span class="marquee-item">💰 Mùa tuyển sinh 2K9 đang bắt đầu — Đăng ký ngay!</span>
+    <span class="marquee-item">🚀 Hoa hồng <span>500.000đ</span>/học sinh đăng ký thành công</span>
+    <span class="marquee-item">🎯 <span>2.000+</span> Học sinh 2K9 đã đăng ký qua Đại Sứ HSA</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="marquee-item">🥇 Nguyễn Minh Anh — <span>125/150</span> HSA 2026 — 7 học sinh đăng ký</span>
+    <span class="marquee-item">🏆 Trần Quốc Bảo — <span>118/150</span> — 4 học sinh đăng ký — <span>2.000.000đ</span></span>
+    <span class="marquee-item">⭐ Lê Thu Hà — <span>130/150</span> — 11 học sinh — <span>5.500.000đ</span></span>
+    <span class="marquee-item">💰 Mùa tuyển sinh 2K9 đang bắt đầu — Đăng ký ngay!</span>
+    <span class="marquee-item">🚀 Hoa hồng <span>500.000đ</span>/học sinh đăng ký thành công</span>
+    <span class="marquee-item">🎯 <span>2.000+</span> Học sinh 2K9 đã đăng ký qua Đại Sứ HSA</span>
+  </div>
+</div>
+
+<!-- ===== SECTION 2: WHY YOU ===== -->
+<section class="section why-section">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title">💡 Vì sao CHÍNH BẠN là người chúng tôi tìm?</h2>
+      <p class="section-sub">Chương trình này được thiết kế dành riêng cho học sinh 2K8 đã học tại HSA Education và chinh phục kỳ thi HSA 2026.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="why-card reveal" style="transition-delay:.1s">
+        <div class="card-icon">🎯</div>
+        <div class="card-title">Bạn đã đi qua hành trình</div>
+        <p class="card-body">Bạn hiểu rõ HSA cần ôn gì, học ở đâu, cảm giác lo lắng và niềm vui khi cầm kết quả. Đó là điều mà không một quảng cáo nào có thể truyền tải được.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.2s">
+        <div class="card-icon">🏆</div>
+        <div class="card-title">Bạn có thành tích thật</div>
+        <p class="card-body">Điểm HSA 2026 của bạn chính là bằng chứng sống — chân thực, gần gũi và đáng tin với mọi học sinh 2K9 đang phân vân chọn nơi ôn luyện.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.3s">
+        <div class="card-icon">📱</div>
+        <div class="card-title">Bạn có mạng lưới riêng</div>
+        <p class="card-body">Bạn bè, em họ, đàn em ở trường, cộng đồng học sinh trên TikTok/Facebook — đó là những kênh quảng bá tự nhiên mà HSA không thể tự tiếp cận.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.4s">
+        <div class="card-icon">💸</div>
+        <div class="card-title">Bạn xứng đáng được trả công</div>
+        <p class="card-body">Mỗi học sinh 2K9 bạn giúp tìm đúng nơi ôn luyện = một khoản hoa hồng thật đổ về tài khoản. Đơn giản, minh bạch, đúng hẹn.</p>
+      </div>
+    </div>
+    <p class="bridge-text reveal">Nếu 4 điều trên đúng với bạn — chương trình này sinh ra là vì bạn.</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: HOW IT WORKS ===== -->
+<section class="section how-section">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title">🛠️ Trở thành Đại Sứ — chỉ 4 bước siêu đơn giản</h2>
+    </div>
+    <div class="steps-grid" style="margin-top:48px">
+      <div class="step-connector" id="step-connector"></div>
+      <div class="step-item reveal" style="transition-delay:.1s">
+        <div class="step-num">1</div>
+        <div class="step-icon">✏️</div>
+        <div class="step-title">Đăng ký</div>
+        <p class="step-desc">Điền form bên dưới với thông tin cá nhân và thành tích HSA của bạn. Mất chưa đến 2 phút.</p>
+      </div>
+      <div class="step-item reveal" style="transition-delay:.2s">
+        <div class="step-num">2</div>
+        <div class="step-icon">🎁</div>
+        <div class="step-title">Nhận bộ công cụ riêng</div>
+        <p class="step-desc">HSA gửi bạn link đăng ký riêng (gắn mã đại sứ), bộ ấn phẩm truyền thông, thông tin chi tiết về khóa học 2K9.</p>
+      </div>
+      <div class="step-item reveal" style="transition-delay:.3s">
+        <div class="step-num">3</div>
+        <div class="step-icon">📲</div>
+        <div class="step-title">Chia sẻ tự nhiên</div>
+        <p class="step-desc">Đăng story, post bài, chia sẻ trong nhóm bạn, kể với đàn em ở trường. Bất cứ cách nào bạn cảm thấy thoải mái — không gò bó kịch bản.</p>
+      </div>
+      <div class="step-item reveal" style="transition-delay:.4s">
+        <div class="step-num">4</div>
+        <div class="step-icon">💰</div>
+        <div class="step-title">Nhận hoa hồng</div>
+        <p class="step-desc">Mỗi học sinh 2K9 đăng ký qua link của bạn = bạn nhận đến 500.000đ. Đối soát cuối tháng, chuyển khoản sau 3-5 ngày làm việc.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: BENEFITS ===== -->
+<section class="section benefits-section" id="benefits">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title" style="background:var(--hero-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">🎯 6 Quyền lợi VIP dành cho Đại Sứ HSA</h2>
+    </div>
+    <div class="benefits-grid" style="margin-top:56px">
+
+      <div class="benefit-row">
+        <div class="benefit-text-col reveal-left">
+          <div class="benefit-tag">💵 Hoa hồng</div>
+          <h3 class="benefit-title">Nhận đến <span>500.000đ</span> mỗi học sinh đăng ký thành công</h3>
+          <p class="benefit-desc">Không giới hạn số lượng giới thiệu. Càng nhiều bạn 2K9 đăng ký, thu nhập của bạn càng tăng. Thu nhập của bạn được quyết định bởi nỗ lực của chính bạn.</p>
+          <div class="benefit-note">Mức hoa hồng phụ thuộc vào loại khóa học học sinh đăng ký. Chi tiết gửi trong tài liệu đại sứ sau đăng ký.</div>
+        </div>
+        <div class="reveal-right">
+          <div class="benefit-visual">
+            <div class="bv-item"><span class="bv-icon">💸</span><div class="bv-text"><strong>500.000đ</strong>/ học sinh toàn diện</div></div>
+            <div class="bv-item"><span class="bv-icon">📅</span><div class="bv-text"><strong>Cuối tháng</strong>đối soát minh bạch</div></div>
+            <div class="bv-item"><span class="bv-icon">⚡</span><div class="bv-text"><strong>3-5 ngày</strong>chuyển khoản sau đối soát</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="benefit-row reverse">
+        <div class="benefit-text-col reveal-right">
+          <div class="benefit-tag">🎨 Ấn phẩm</div>
+          <h3 class="benefit-title">Bộ ấn phẩm truyền thông <span>chuyên nghiệp</span></h3>
+          <p class="benefit-desc">Poster, infographic, video clip, story template, caption mẫu — tất cả đều được team HSA thiết kế sẵn. Bạn chỉ cần chọn và đăng — không cần biết thiết kế.</p>
+        </div>
+        <div class="reveal-left">
+          <div class="benefit-visual">
+            <div class="bv-item"><span class="bv-icon">🖼️</span><div class="bv-text"><strong>Poster + Story</strong>thiết kế sẵn, chỉ cần đăng</div></div>
+            <div class="bv-item"><span class="bv-icon">🎬</span><div class="bv-text"><strong>Video clip</strong>viral-ready template</div></div>
+            <div class="bv-item"><span class="bv-icon">✍️</span><div class="bv-text"><strong>Caption mẫu</strong>tối ưu cho từng platform</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="benefit-row">
+        <div class="benefit-text-col reveal-left">
+          <div class="benefit-tag">🏅 Danh tiếng</div>
+          <h3 class="benefit-title">Chứng nhận Đại Sứ <span>HSA Education</span></h3>
+          <p class="benefit-desc">Bonus đẹp cho CV đại học và xin học bổng. Đại sứ xuất sắc còn được vinh danh trên fanpage HSA với hàng nghìn lượt theo dõi và nhận quà tặng đặc biệt.</p>
+        </div>
+        <div class="reveal-right">
+          <div class="benefit-visual">
+            <div class="bv-item"><span class="bv-icon">📜</span><div class="bv-text"><strong>Chứng nhận</strong>có giá trị cho CV đại học</div></div>
+            <div class="bv-item"><span class="bv-icon">🌟</span><div class="bv-text"><strong>Vinh danh</strong>trên fanpage HSA chính thức</div></div>
+            <div class="bv-item"><span class="bv-icon">🎁</span><div class="bv-text"><strong>Quà tặng</strong>đại sứ xuất sắc hàng tháng</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="mid-cta-wrap reveal">
+      <button class="btn-primary" onclick="scrollToForm()">💼 Tôi muốn trở thành Đại Sứ — Đăng ký ngay</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 5: TESTIMONIALS ===== -->
+<section class="section testimonials-section">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title">🌟 Họ đã làm được — bạn cũng vậy</h2>
+      <p class="section-sub">Câu chuyện minh họa từ các Đại Sứ HSA mùa trước</p>
+    </div>
+    <div class="testimonials-slider reveal">
+      <div class="slider-track" id="slider-track">
+        <div class="testimonial-card">
+          <div class="tcard-header">
+            <div class="tcard-avatar">👩‍🎓</div>
+            <div class="tcard-info">
+              <div class="tcard-name">Nguyễn Minh Anh</div>
+              <div class="tcard-school">THPT Chuyên KHTN Hà Nội</div>
+              <span class="tcard-score">HSA 125/150</span>
+            </div>
+          </div>
+          <p class="tcard-quote">"Mình chỉ đăng story kể về 3 tháng học HSA tại HSA Education và những thầy cô đã thay đổi điểm số của mình. Bất ngờ là 7 đứa em 2K9 inbox xin link. Tháng đầu mình nhận 3,5 triệu — đủ tiền mua laptop mới chuẩn bị vào đại học."</p>
+          <div class="tcard-stats">
+            <div class="tstat"><div class="tstat-num">7</div><div class="tstat-label">Học sinh đăng ký</div></div>
+            <div class="tstat"><div class="tstat-num">3,5tr</div><div class="tstat-label">Hoa hồng nhận được</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tcard-header">
+            <div class="tcard-avatar">👨‍🎓</div>
+            <div class="tcard-info">
+              <div class="tcard-name">Trần Quốc Bảo</div>
+              <div class="tcard-school">THPT Lê Quý Đôn</div>
+              <span class="tcard-score">HSA 118/150</span>
+            </div>
+          </div>
+          <p class="tcard-quote">"Em họ mình thi 2K9, tự nhiên cả lớp em ấy đều hỏi mình ôn ở đâu. Mình kể đúng sự thật về HSA Education và gửi link riêng. 4 đứa đăng ký, mình kiếm 2 triệu mà không tốn một đồng quảng cáo nào."</p>
+          <div class="tcard-stats">
+            <div class="tstat"><div class="tstat-num">4</div><div class="tstat-label">Học sinh đăng ký</div></div>
+            <div class="tstat"><div class="tstat-num">2tr</div><div class="tstat-label">Hoa hồng nhận được</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tcard-header">
+            <div class="tcard-avatar">👩‍🎓</div>
+            <div class="tcard-info">
+              <div class="tcard-name">Lê Thu Hà</div>
+              <div class="tcard-school">THPT Chuyên Sư phạm Hà Nội</div>
+              <span class="tcard-score">HSA 130/150</span>
+            </div>
+          </div>
+          <p class="tcard-quote">"Lúc đầu mình tham gia vì tò mò. Sau 2 tháng làm Đại Sứ, mình nhận hơn 5 triệu và quan trọng hơn — cảm giác tự hào khi giúp đàn em chọn đúng nơi ôn luyện như mình từng được giúp."</p>
+          <div class="tcard-stats">
+            <div class="tstat"><div class="tstat-num">11</div><div class="tstat-label">Học sinh đăng ký</div></div>
+            <div class="tstat"><div class="tstat-num">5,5tr</div><div class="tstat-label">Hoa hồng nhận được</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="slider-dots">
+        <button class="dot active" onclick="goSlide(0)"></button>
+        <button class="dot" onclick="goSlide(1)"></button>
+        <button class="dot" onclick="goSlide(2)"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTERS -->
+<div class="counters-section">
+  <div class="counters-grid">
+    <div class="counter-item reveal">
+      <span class="counter-num" data-target="150" data-suffix="+">0</span>
+      <div class="counter-label">🎓 Đại sứ<br>đang hoạt động</div>
+    </div>
+    <div class="counter-item reveal" style="transition-delay:.15s">
+      <span class="counter-num" data-target="800" data-prefix="" data-suffix="tr+">0</span>
+      <div class="counter-label">💰 Hoa hồng<br>đã chi trả (VNĐ)</div>
+    </div>
+    <div class="counter-item reveal" style="transition-delay:.3s">
+      <span class="counter-num" data-target="2000" data-suffix="+">0</span>
+      <div class="counter-label">👨‍🎓 Học sinh 2K9<br>đã đăng ký qua đại sứ</div>
+    </div>
+    <div class="counter-item reveal" style="transition-delay:.45s">
+      <span class="counter-num" data-target="3" data-suffix="-5 ngày">0</span>
+      <div class="counter-label">⏱ Thời gian<br>nhận hoa hồng</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 6: SUPPORT ===== -->
+<section class="section support-section">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title">🛡️ Bạn không cô đơn — HSA đồng hành cùng bạn</h2>
+    </div>
+    <div class="support-grid" style="margin-top:48px">
+      <div class="support-card reveal" style="transition-delay:.1s">
+        <span class="support-anim">🎬</span>
+        <div class="support-title">Ấn phẩm truyền thông sẵn sàng</div>
+        <p class="support-desc">Toàn bộ poster, video, infographic, caption mẫu được thiết kế bởi team marketing chuyên nghiệp. Bạn chỉ cần chọn và đăng.</p>
+      </div>
+      <div class="support-card reveal" style="transition-delay:.2s">
+        <span class="support-anim" style="animation-delay:.5s">📚</span>
+        <div class="support-title">Thông tin sản phẩm chi tiết</div>
+        <p class="support-desc">Lộ trình khóa học 2K9, đội ngũ giảng viên, học phí, ưu đãi — tổng hợp trong tài liệu riêng cho đại sứ. Trả lời được mọi câu hỏi của em 2K9.</p>
+      </div>
+      <div class="support-card reveal" style="transition-delay:.3s">
+        <span class="support-anim" style="animation-delay:1s">💝</span>
+        <div class="support-title">Chăm sóc học sinh sau đăng ký</div>
+        <p class="support-desc">Sau khi học sinh đăng ký qua link của bạn, đội ngũ tư vấn HSA tiếp nhận và chăm sóc tận tình. Bạn được giải phóng khỏi việc "chốt", chỉ tập trung chia sẻ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORM ===== -->
+<section class="form-section" id="form-section">
+  <div class="form-card" id="form-card">
+    <div id="form-content">
+      <span class="form-badge">🎯</span>
+      <h2 class="form-title">Đăng ký làm Đại Sứ HSA<br>Mất chưa đến 2 phút</h2>
+      <p class="form-sub">Điền form, đội ngũ HSA sẽ liên hệ với bạn trong vòng 24 giờ để cấp link đại sứ và bộ công cụ truyền thông.</p>
+      <div id="register-form">
+        <div class="field-group">
+          <label class="field-label">Họ và tên *</label>
+          <div class="field-wrap">
+            <span class="field-icon">👤</span>
+            <input type="text" id="f-name" placeholder="VD: Nguyễn Minh Anh">
+          </div>
+          <div class="field-error" id="err-name">Vui lòng nhập họ và tên</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">Số điện thoại *</label>
+          <div class="field-wrap">
+            <span class="field-icon">📱</span>
+            <input type="tel" id="f-phone" placeholder="VD: 0987 654 321">
+          </div>
+          <div class="field-error" id="err-phone">Vui lòng nhập SĐT hợp lệ (10 số, bắt đầu 0)</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">Email *</label>
+          <div class="field-wrap">
+            <span class="field-icon">✉️</span>
+            <input type="email" id="f-email" placeholder="VD: minhanh2008@gmail.com">
+          </div>
+          <div class="field-error" id="err-email">Vui lòng nhập email hợp lệ</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">Thành tích HSA 2026 của bạn *</label>
+          <div class="field-wrap">
+            <span class="field-icon">🏆</span>
+            <input type="text" id="f-score" placeholder="VD: 125/150, top 5% thí sinh">
+          </div>
+          <div class="field-helper">Hãy ghi điểm số HSA và thành tích nổi bật khác nếu có</div>
+          <div class="field-error" id="err-score">Vui lòng nhập thành tích HSA của bạn</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">Thu nhập mong muốn hàng tháng *</label>
+          <div class="field-wrap">
+            <span class="field-icon">💰</span>
+            <select id="f-income">
+              <option value="">-- Chọn mục tiêu thu nhập --</option>
+              <option>Dưới 1.000.000đ</option>
+              <option>1.000.000đ - 3.000.000đ</option>
+              <option>3.000.000đ - 5.000.000đ</option>
+              <option>5.000.000đ - 10.000.000đ</option>
+              <option>Trên 10.000.000đ</option>
+            </select>
+          </div>
+          <div class="field-helper">Mục tiêu thu nhập giúp HSA tư vấn chiến lược chia sẻ phù hợp với bạn</div>
+          <div class="field-error" id="err-income">Vui lòng chọn mục tiêu thu nhập</div>
+        </div>
+        <div class="field-group">
+          <div class="checkbox-wrap">
+            <input type="checkbox" id="f-agree">
+            <label class="checkbox-label" for="f-agree">Tôi đồng ý nhận thông tin từ HSA Education và đồng ý với <a href="#">Điều khoản chương trình Đại Sứ</a>.</label>
+          </div>
+          <div class="field-error" id="err-agree">Vui lòng đồng ý với điều khoản để tiếp tục</div>
+        </div>
+        <button class="btn-submit" onclick="submitForm()">🚀 ĐĂNG KÝ NGAY — TRỞ THÀNH ĐẠI SỨ HSA</button>
+        <p class="form-secure">🔒 Thông tin của bạn được bảo mật tuyệt đối • Không spam • Không phí đăng ký</p>
+      </div>
+    </div>
+    <div class="thank-you" id="thank-you">
+      <span class="ty-emoji">🎉</span>
+      <h2 class="ty-title">Cảm ơn bạn đã đăng ký!</h2>
+      <p class="ty-sub">Đội ngũ HSA sẽ liên hệ với bạn trong vòng <strong>24 giờ</strong> qua SĐT/Email đã đăng ký để cấp link đại sứ và bộ công cụ truyền thông.<br><br>Trong thời gian chờ, hãy theo dõi fanpage HSA Education để cập nhật thông tin mới nhất! 🚀</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq-section">
+  <div class="section-inner" style="max-width:760px">
+    <div class="text-center reveal">
+      <h2 class="section-title">❓ Câu hỏi thường gặp</h2>
+    </div>
+    <div class="faq-list reveal" style="margin-top:40px">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Làm Đại Sứ có mất phí gì không? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Hoàn toàn MIỄN PHÍ. Bạn không cần đóng bất kỳ khoản nào. HSA cung cấp toàn bộ link, ấn phẩm, tài liệu — bạn chỉ cần chia sẻ và nhận hoa hồng.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Em không có nhiều follow trên mạng xã hội thì có làm được không? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Hoàn toàn được! Đại sứ thành công nhất thường không phải người nhiều follower, mà là người chia sẻ chân thật với bạn bè, em họ, đàn em ở trường. Đó là quan hệ thật, dễ chuyển đổi nhất.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Khi nào em nhận được hoa hồng? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">HSA đối soát số học sinh đăng ký vào cuối mỗi tháng. Hoa hồng được chuyển khoản trong vòng 3-5 ngày làm việc sau đó. Hoàn toàn minh bạch, đúng hẹn.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Mức hoa hồng 500.000đ áp dụng cho tất cả khóa học không? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Mức hoa hồng phụ thuộc vào loại khóa học mà học sinh 2K9 đăng ký. Mức cao nhất là 500.000đ/học sinh cho các khóa học toàn diện. Chi tiết đầy đủ được gửi trong tài liệu đại sứ sau khi bạn đăng ký.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Em phải tự thuyết phục học sinh 2K9 đăng ký à? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Không. Bạn chỉ cần chia sẻ trải nghiệm và gửi link. Đội ngũ tư vấn HSA sẽ tiếp nhận, tư vấn lộ trình và hỗ trợ học sinh chốt đăng ký. Bạn được giải phóng khỏi việc "chốt sale".</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Em đang ôn thi đại học, có thời gian làm Đại Sứ không? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Trung bình mỗi đại sứ chỉ dành 15-30 phút/ngày để đăng story, trả lời inbox. Chương trình thiết kế linh hoạt, không yêu cầu KPI ép buộc — bạn làm theo tốc độ của mình.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Em không học HSA Education có đăng ký được không? <span class="faq-chevron">▼</span></button>
+        <div class="faq-a">Chương trình này dành riêng cho học sinh 2K8 đã học tại HSA Education và đã thi HSA 2026. Đây là điều kiện bắt buộc để đảm bảo tính chân thật của chia sẻ — và đó cũng là thứ khiến đại sứ HSA thuyết phục hơn bất kỳ quảng cáo nào.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta">
+  <span class="star-float">⭐</span>
+  <span class="star-float">✨</span>
+  <span class="star-float">🌟</span>
+  <span class="star-float">💫</span>
+  <h2 class="final-title reveal">
+    Mùa tuyển sinh 2K9 chỉ kéo dài vài tháng.<br>
+    <em>Đừng để cơ hội trôi qua.</em>
+  </h2>
+  <p class="final-sub reveal">Mỗi ngày trì hoãn = một học sinh 2K9 đăng ký qua đại sứ khác = một khoản hoa hồng bạn đã có thể nhận.</p>
+  <div class="final-bullets reveal">
+    <div class="final-bullet">Đăng ký miễn phí — không rủi ro</div>
+    <div class="final-bullet">Hoa hồng đến 500.000đ/học sinh — chi trả đúng hẹn</div>
+    <div class="final-bullet">HSA hỗ trợ A-Z: ấn phẩm, tư vấn, chăm sóc học sinh</div>
+  </div>
+  <div class="final-cta-inner reveal">
+    <button class="btn-final" onclick="scrollToForm()">🚀 ĐĂNG KÝ LÀM ĐẠI SỨ HSA NGAY</button>
+    <p class="final-assurance">🔒 Mất chưa đến 2 phút • Phản hồi trong 24h • Hoàn toàn miễn phí</p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">HSA <span>Education</span></div>
+        <p class="footer-tagline">Đồng hành cùng học sinh chinh phục kỳ thi HSA — BCA — QDA — V-ACT</p>
+        <p class="footer-address">Số 11B, Ngách 3/29, Ngõ 3, Phạm Tuấn Tài, Nghĩa Đô, Hà Nội</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Liên hệ</div>
+        <a href="tel:0000000000" class="footer-link">📞 Hotline: [CẦN ĐIỀN]</a>
+        <a href="mailto:daisu@hsa.edu.vn" class="footer-link">✉️ daisu@hsa.edu.vn</a>
+        <a href="#" class="footer-link">💬 Zalo OA HSA Education</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Theo dõi HSA</div>
+        <p style="color:rgba(255,255,255,.5);font-size:13px;margin-bottom:14px">Cập nhật ấn phẩm mới hàng tuần</p>
+        <div class="social-row">
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">🎵</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">▶️</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 HSA Education. All rights reserved.</div>
+      <div class="footer-links-row">
+        <a href="#">Điều khoản đại sứ</a>
+        <a href="#">Chính sách bảo mật</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Exit Popup -->
+<div class="exit-popup" id="exit-popup">
+  <div class="exit-card">
+    <button class="exit-close" onclick="closeExit()">✕</button>
+    <span class="exit-emoji">🎁</span>
+    <h3 class="exit-title">Khoan đã!</h3>
+    <p class="exit-body">Bạn chỉ mất 2 phút để đăng ký làm Đại Sứ. Đội ngũ HSA sẽ liên hệ trong 24h và cấp bộ công cụ truyền thông chuyên nghiệp miễn phí ngay sau đó.</p>
+    <button class="exit-cta" onclick="closeExit();scrollToForm()">🚀 Đăng ký ngay — Miễn phí</button><br>
+    <button class="exit-no" onclick="closeExit()">Không, cảm ơn</button>
+  </div>
+</div>
+
+<script>
+// ===== PROGRESS BAR =====
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+  document.getElementById('progress-bar').style.width = scrolled + '%';
+  // Sticky header
+  const header = document.getElementById('sticky-header');
+  if (window.scrollY > 400) header.classList.add('visible');
+  else header.classList.remove('visible');
+});
+
+// ===== TYPING ANIMATION =====
+const typingText = "Tham gia chương trình Đại Sứ Truyền Thông HSA Education — chia sẻ hành trình của bạn với các em 2K9, biến kinh nghiệm học tập thành thu nhập thật, không giới hạn.";
+let typingIdx = 0;
+const typingEl = document.getElementById('typing-sub');
+function typeChar() {
+  if (typingIdx < typingText.length) {
+    typingEl.textContent += typingText[typingIdx++];
+    setTimeout(typeChar, 28);
+  }
+}
+setTimeout(typeChar, 800);
+
+// ===== SCROLL REVEAL =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      // Step connector
+      if (e.target.id === 'step-connector') {
+        setTimeout(() => e.target.classList.add('visible'), 100);
+      }
+    }
+  });
+}, {threshold: 0.15});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,#step-connector').forEach(el => observer.observe(el));
+
+// ===== COUNTER ANIMATION =====
+function animateCount(el, target, suffix, prefix) {
+  let current = 0;
+  const dur = 1800;
+  const step = target / (dur / 16);
+  const timer = setInterval(() => {
+    current = Math.min(current + step, target);
+    const display = Math.floor(current);
+    el.textContent = (prefix || '') + display.toLocaleString('vi') + (suffix || '');
+    if (current >= target) clearInterval(timer);
+  }, 16);
+}
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting && !e.target.dataset.counted) {
+      e.target.dataset.counted = '1';
+      animateCount(e.target, +e.target.dataset.target, e.target.dataset.suffix, e.target.dataset.prefix);
+    }
+  });
+}, {threshold: 0.5});
+document.querySelectorAll('.counter-num[data-target]').forEach(el => counterObserver.observe(el));
+
+// Hero mini stats
+setTimeout(() => {
+  animateCount(document.getElementById('v-stat1'), 150, '+');
+  animateCount(document.getElementById('v-stat2'), 800, 'tr+');
+  animateCount(document.getElementById('v-stat3'), 2000, '+');
+}, 600);
+
+// ===== SLIDER =====
+let slideIdx = 0;
+function goSlide(idx) {
+  slideIdx = idx;
+  const track = document.getElementById('slider-track');
+  const card = track.querySelector('.testimonial-card');
+  const cardW = card.offsetWidth + 24;
+  let perView = 3;
+  if (window.innerWidth <= 768) perView = 1;
+  else if (window.innerWidth <= 900) perView = 2;
+  track.style.transform = `translateX(-${idx * cardW}px)`;
+  document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+}
+// Auto slide
+setInterval(() => {
+  const perView = window.innerWidth <= 768 ? 1 : window.innerWidth <= 900 ? 2 : 3;
+  slideIdx = (slideIdx + 1) % Math.max(1, 3 - perView + 1);
+  goSlide(slideIdx);
+}, 5000);
+
+// ===== FAQ =====
+function toggleFaq(btn) {
+  const isOpen = btn.classList.contains('open');
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.classList.remove('open');
+    q.nextElementSibling.classList.remove('open');
+  });
+  if (!isOpen) {
+    btn.classList.add('open');
+    btn.nextElementSibling.classList.add('open');
+  }
+}
+
+// ===== FORM =====
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbyU9EA-X5Z_WQck8OTN0fcKl8fHh4V5iY5L0gRHhhSggu5tYkzWxlNDVv59nI9OM8gLCg/exec';
+
+function scrollToForm() {
+  document.getElementById('form-section').scrollIntoView({behavior:'smooth'});
+}
+function showError(id, show) {
+  document.getElementById(id).style.display = show ? 'block' : 'none';
+}
+async function submitForm() {
+  let valid = true;
+  const name   = document.getElementById('f-name').value.trim();
+  const phone  = document.getElementById('f-phone').value.trim();
+  const email  = document.getElementById('f-email').value.trim();
+  const score  = document.getElementById('f-score').value.trim();
+  const income = document.getElementById('f-income').value;
+  const agree  = document.getElementById('f-agree').checked;
+
+  if (!name)   { showError('err-name',   true); valid = false; } else showError('err-name',   false);
+  if (!/^0\d{9}$/.test(phone.replace(/\s/g,''))) {
+                 showError('err-phone',  true); valid = false; } else showError('err-phone',  false);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                 showError('err-email',  true); valid = false; } else showError('err-email',  false);
+  if (!score)  { showError('err-score',  true); valid = false; } else showError('err-score',  false);
+  if (!income) { showError('err-income', true); valid = false; } else showError('err-income', false);
+  if (!agree)  { showError('err-agree',  true); valid = false; } else showError('err-agree',  false);
+
+  if (!valid) return;
+
+  // Disable button, show loading state
+  const btn = document.querySelector('.btn-submit');
+  const originalText = btn.textContent;
+  btn.textContent = '⏳ Đang gửi...';
+  btn.disabled = true;
+
+  try {
+    // no-cors: Apps Script không hỗ trợ CORS nhưng data vẫn ghi vào Sheet thành công
+    await fetch(SHEET_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, phone, email, score, income, source: 'Landing Page Đại Sứ 2K9' })
+    });
+
+    // Thành công
+    launchConfetti();
+    document.getElementById('form-content').style.display = 'none';
+    document.getElementById('thank-you').classList.add('show');
+
+  } catch (err) {
+    // Khôi phục button nếu lỗi mạng
+    btn.textContent = originalText;
+    btn.disabled = false;
+    alert('Có lỗi xảy ra, vui lòng thử lại hoặc liên hệ HSA qua Zalo!');
+    console.error(err);
+  }
+}
+
+// ===== CONFETTI =====
+function launchConfetti() {
+  const colors = ['#FFB627','#FF8A00','#0A3D91','#1E5FB8','#ffffff','#ff4757'];
+  for (let i = 0; i < 80; i++) {
+    const piece = document.createElement('div');
+    piece.className = 'confetti-piece';
+    piece.style.cssText = `
+      left:${Math.random()*100}vw;
+      top:${Math.random()*20-20}px;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      width:${Math.random()*12+6}px;
+      height:${Math.random()*12+6}px;
+      animation-delay:${Math.random()*1}s;
+      animation-duration:${Math.random()*2+2}s;
+      border-radius:${Math.random() > 0.5 ? '50%' : '2px'};
+    `;
+    document.body.appendChild(piece);
+    setTimeout(() => piece.remove(), 4000);
+  }
+}
+
+// ===== EXIT POPUP =====
+let exitShown = false;
+document.addEventListener('mouseleave', (e) => {
+  if (e.clientY <= 5 && !exitShown && window.innerWidth > 768) {
+    exitShown = true;
+    document.getElementById('exit-popup').classList.add('show');
+  }
+});
+function closeExit() {
+  document.getElementById('exit-popup').classList.remove('show');
+}
+
+// Close popup on backdrop click
+document.getElementById('exit-popup').addEventListener('click', function(e) {
+  if (e.target === this) closeExit();
+});
+</script>
+</body>
+</html>
